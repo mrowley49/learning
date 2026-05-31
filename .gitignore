@@ -1,0 +1,14 @@
+# Local Google Drive sync artifacts
+drive_dl/
+downloads/
+
+# Credentials — never commit
+service_account.json
+*.credentials.json
+*-key.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
